@@ -1,0 +1,7 @@
+1. Keep the Excel dataset in the same folder as the notebook.
+2. Install packages: pip install -r requirements.txt
+3. Start Jupyter: jupyter notebook
+4. Open Risk_Alert_Classifier.ipynb.
+5. Choose Kernel > Restart & Run All.
+6. Save screenshots of the generated metric tables and ROC chart for submission.
+7. Read README.md and Project_Theory_and_Guide.pdf.
